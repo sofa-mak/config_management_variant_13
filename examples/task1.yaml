@@ -1,0 +1,36 @@
+program:
+  - load_const: 15
+  - load_const: 100
+  - write_mem: 0
+  - load_const: 240
+  - load_const: 101
+  - write_mem: 0
+  - load_const: 55
+  - load_const: 102
+  - write_mem: 0
+  - load_const: 170
+  - load_const: 103
+  - write_mem: 0
+  - load_const: 3
+  - load_const: 104
+  - write_mem: 0
+  
+  - load_const: 100
+  - read_mem
+  - bitreverse: 100
+  
+  - load_const: 101
+  - read_mem
+  - bitreverse: 101
+  
+  - load_const: 102
+  - read_mem
+  - bitreverse: 102
+  
+  - load_const: 103
+  - read_mem
+  - bitreverse: 103
+  
+  - load_const: 104
+  - read_mem
+  - bitreverse: 104

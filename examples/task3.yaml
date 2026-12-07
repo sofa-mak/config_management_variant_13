@@ -1,0 +1,7 @@
+program:
+  - load_const: 128
+  - load_const: 20
+  - write_mem: 0
+  - load_const: 20
+  - read_mem
+  - bitreverse: 20
