@@ -1,0 +1,9 @@
+"""Constants for the Virtual Machine."""
+
+CMD_LOAD_CONST = 115
+CMD_READ_MEM = 32
+CMD_WRITE_MEM = 14
+CMD_BITREVERSE = 121
+
+MEMORY_SIZE = 1024
+BITS_8 = 8
